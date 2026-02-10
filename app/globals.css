@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* Ye zaroori hai layout.js wali trick ke liye */
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Browser ka default scroll band */
+  -webkit-overflow-scrolling: touch; /* Mobile smooth scrolling */
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Baaki styles same... */
+.playfair {
+  font-family: 'Playfair Display', serif;
+}
+.buy-container {
+  padding: 30px;
+  border: 1px solid #E2E2E2;
+  border-radius: 8px;
+  box-shadow: 10px 16px 22px 0px rgba(0, 0, 0, 0.1);
+  background: white;
+}
